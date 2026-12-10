@@ -1,0 +1,61 @@
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/captures/
+android/.cxx/
+android/app/debug/
+android/app/profile/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Signing certificates and keys
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Generated files
+coverage/
+doc/api/
+*.freezed.dart
+*.g.dart
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
