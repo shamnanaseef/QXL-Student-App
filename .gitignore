@@ -1,61 +1,90 @@
 
-# Flutter / Dart
+# ==========================================
+# Flutter & Dart
+# ==========================================
 .dart_tool/
 .packages
+.pub-cache/
 .pub/
 build/
 .flutter-plugins
 .flutter-plugins-dependencies
 .metadata
 
-# IDE
+# Generated documentation
+**/doc/api/
+
+# ==========================================
+# IDE & Editor
+# ==========================================
 .idea/
 *.iml
+*.ipr
+*.iws
 .vscode/
 
+# ==========================================
 # Android
-android/.gradle/
-android/local.properties
-android/key.properties
-android/captures/
-android/.cxx/
-android/app/debug/
-android/app/profile/
+# ==========================================
+/android/.gradle/
+/android/local.properties
+/android/key.properties
+/android/.cxx/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
 
+# ==========================================
 # iOS
-ios/Pods/
-ios/.symlinks/
-ios/Flutter/Flutter.framework/
-ios/Flutter/Flutter.podspec/
-ios/Runner/GeneratedPluginRegistrant.*
+# ==========================================
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/.last_build_id
 
+# ==========================================
 # macOS
+# ==========================================
 .DS_Store
 .AppleDouble
 .LSOverride
+*.swp
 
-# Logs
-*.log
-
-# Environment variables and secrets
+# ==========================================
+# Secrets & Environment Variables
+# ==========================================
 .env
 .env.*
 !.env.example
 
-# Signing certificates and keys
+# ==========================================
+# Signing Certificates & Credentials
+# ==========================================
 *.jks
 *.keystore
 *.p12
 *.mobileprovision
 *.provisionprofile
 
-# Generated files
-coverage/
-doc/api/
-*.freezed.dart
-*.g.dart
-
-# Temporary files
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+*.log
 *.tmp
-*.swp
 *.bak
+*.pyc
+.history/
+.atom/
+.svn/
+
+# ==========================================
+# Flutter Build & Obfuscation
+# ==========================================
+app.*.symbols
+app.*.map.json
+coverage/
+
+# ==========================================
+# Swift Package Manager
+# ==========================================
+.swiftpm/
+migrate_working_dir/
