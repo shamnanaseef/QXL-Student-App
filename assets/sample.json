@@ -1,0 +1,28 @@
+{
+    "courses" :[
+        {
+            "title" : "Maths Foundation",
+            "disription" : "Foundation course for Students",
+            "tutor" : "Shamna",
+            "Sections" : 10
+        },
+        {
+            "title" : "Maths Basic Arithmetics",
+            "disription" : "Basic Arithmetic operation course for Students",
+            "tutor" : "Shamna",
+            "Sections" : 20
+        },
+        {
+            "title" : "Chemistry Foundation",
+            "disription" : "Foundation course for Students",
+            "tutor" : "Anju",
+            "Sections" : 10
+        },
+        {
+            "title" : "Maths Algebra",
+            "disription" : "Maths Algebra for Students",
+            "tutor" : "Anil",
+            "Sections" : 15
+        }
+    ]
+}
